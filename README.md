@@ -33,7 +33,8 @@ This project implements complete **CRUD operations** and provides **interactive 
 ## 📂 Project Structure
 
 prisma-rest-api-swagger/
-│
+
+
 ├── config
 
  └── db.js
